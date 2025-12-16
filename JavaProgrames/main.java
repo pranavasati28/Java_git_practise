@@ -7,5 +7,8 @@ public class main {
         util.setName("pranav asati");
         System.out.println("Data: " + util.getData());
         System.out.println("Name: " + util.getName());
+
+        JavaProgrames.java_more_Programmes.student s1 = new JavaProgrames.java_more_Programmes.student(1, "Alice");
+        s1.display();
     }
 }
